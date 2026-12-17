@@ -1,0 +1,23 @@
+{
+  "strata": ["single-sheet workbooks", "multi-sheet workbooks"],
+  "converters": [
+    {
+      "name": "A",
+      "results": [
+        { "passed": 9, "attempted": 10 },
+        { "passed": 54, "attempted": 90 }
+      ]
+    },
+    {
+      "name": "B",
+      "results": [
+        { "passed": 72, "attempted": 90 },
+        { "passed": 5, "attempted": 10 }
+      ]
+    }
+  ],
+  "targetMixes": [
+    { "name": "balanced", "weights": [50, 50] },
+    { "name": "multi-sheet-heavy", "weights": [30, 70] }
+  ]
+}
